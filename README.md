@@ -20,6 +20,19 @@
 - **`fact_guard.py`**：多文件备份、章节级完整性校验、桌面同步与滚动清理
 - **成本估算**：基于 token 用量估算调用成本，定时与云端 API 对照并分析误差来源
 
+## 代码
+
+| 文件 | 说明 |
+|---|---|
+| `scripts/fact_guard.py` | 记忆守护：`check` / `backup` / `verify` / `recover` / `desktop-sync` / `prune` |
+| `scripts/config.example.json` | 配置示例（目录、文件清单、健康阈值、关键章节） |
+
+```bash
+cp scripts/config.example.json scripts/config.json   # 改成自己的路径
+python scripts/fact_guard.py backup
+python scripts/fact_guard.py check
+```
+
 ## 技术栈
 
 `Python` · `SQLite` · `MCP` · `Shell` · `DeepSeek / Claude / GPT`

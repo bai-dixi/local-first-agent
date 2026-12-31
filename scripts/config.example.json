@@ -1,0 +1,16 @@
+{
+  "agent_dir": "C:\\path\\to\\agent",
+  "memory_dir": "C:\\path\\to\\agent\\memory",
+  "backup_dir": "C:\\path\\to\\agent\\memory\\backups",
+  "desktop_backup_dir": "C:\\path\\to\\desktop-backup",
+  "root_files": ["SOUL.md", "USER.md"],
+  "mem_files": ["FACT.md", "TOOLS.md", "JOURNAL.jsonl"],
+  "min_healthy_lines": {
+    "SOUL.md": 20,
+    "USER.md": 10,
+    "FACT.md": 200,
+    "TOOLS.md": 100,
+    "JOURNAL.jsonl": 10
+  },
+  "critical_sections": ["OCR", "桌面工具"]
+}
